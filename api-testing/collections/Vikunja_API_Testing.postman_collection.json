@@ -30,7 +30,7 @@
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"long_token\": false,\n  \"password\": \"testing_passowrd123!\",\n  \"username\": \"testing_account\"\n}",
+          "raw": "{\n  \"long_token\": false,\n  \"password\": \"{{password}}\",\n  \"username\": \"{{username}}\"\n}",
           "options": {
             "raw": {
               "language": "json"

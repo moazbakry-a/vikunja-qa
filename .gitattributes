@@ -1,2 +1,3 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+# Reports are generated files: keep them out of GitHub language statistics
+api-testing/reports/*.html linguist-generated=true

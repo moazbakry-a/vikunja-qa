@@ -2,14 +2,15 @@ import pytest
 from pages.login import LoginPage
 from pages.home import Home
 from test_data.project_tasks_titles import project_title, task1
+from test_data.login_data import VALID_USERNAME, VALID_PASSWORD
 from playwright.sync_api import expect
 
 @pytest.fixture()
 def logged_in_user(page):
     """Fixture to log in a user before running a test."""
     login_page = LoginPage(page)
-    login_page.navigate()
-    login_page.login("testing_account", "testing_passowrd123!")
+    login_page.navigate_to_login_page()
+    login_page.login(VALID_USERNAME, VALID_PASSWORD)
     expect(page.get_by_role("link", name="Projects", exact=True)).to_be_visible()
     return page
 
