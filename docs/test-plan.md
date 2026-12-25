@@ -2,11 +2,11 @@
 
 # Testing Vikunja Task Management
 
-**This project aims to evaluate selected functionality of the Vikunja task and project management application through manual testing, API testing, database testing and UI automation.**
+**This project aims to evaluate selected functionality of the Vikunja task and project management application through manual testing, API testing and UI automation.**
 
 ## In scope
 
-- **login**
+- **Login**
     - Username/email field
     - password field
     - Stay logged in feature
@@ -21,7 +21,7 @@
     - Task completion and reopening.
     - Task deletion.
 
-## Out scope
+## Out of scope
 
 - Complete application testing.
 - Performance, load and stress testing.
@@ -42,7 +42,7 @@
 - Relevant documentation has been reviewed.
 - Required test data are available.
 
-## Exist Criteria
+## Exit Criteria
 
 - Planned tests have been executed.
 - Identified defects have been recorded.
