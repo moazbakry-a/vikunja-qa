@@ -15,7 +15,7 @@ def test_login(page: Page, username, password, testcase_id):
     """Verify login behaviour using different credential combinations."""
 
     login_page = LoginPage(page)
-    login_page.navigate()
+    login_page.navigate_to_login_page()
     login_page.login(username, password)
 
     # Assert

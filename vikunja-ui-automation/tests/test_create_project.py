@@ -14,6 +14,9 @@ def test_create_project(logged_in_user):
     # Verify that the new project is created
     expect(home_page.get_project_link(project_title)).to_be_visible()
 
+    # Clean up, so later tests don't find two projects with the same title
+    home_page.delete_project()
+
     
 
     

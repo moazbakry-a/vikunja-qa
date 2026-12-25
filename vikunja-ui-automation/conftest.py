@@ -8,7 +8,7 @@ from playwright.sync_api import expect
 def logged_in_user(page):
     """Fixture to log in a user before running a test."""
     login_page = LoginPage(page)
-    login_page.navigate()
+    login_page.navigate_to_login_page()
     login_page.login("testing_account", "testing_passowrd123!")
     expect(page.get_by_role("link", name="Projects", exact=True)).to_be_visible()
     return page

@@ -26,6 +26,8 @@ services:
       VIKUNJA_DATABASE_PASSWORD: ${POSTGRES_PASSWORD}
       VIKUNJA_DATABASE_DATABASE: ${POSTGRES_DB}
       VIKUNJA_SERVICE_SECRET: ${VIKUNJA_SERVICE_SECRET}
+      # Local test setup only: the default of 10 logins per minute is too low for the automated suite
+      VIKUNJA_RATELIMIT_NOAUTHLIMIT: 1000
     ports:
       - "127.0.0.1:3456:3456"
     volumes:
