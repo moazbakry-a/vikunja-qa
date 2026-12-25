@@ -1,5 +1,9 @@
+import os
 
-VALID_PASSWORD = "testing_passowrd123!"
+
+VALID_PASSWORD = os.environ.get("VIKUNJA_PASSWORD")
+if not VALID_PASSWORD:
+    raise RuntimeError("Set VIKUNJA_PASSWORD to the password of your local test account (see README).")
 VALID_USERNAME = "testing_account"
 
 login_cases = [
